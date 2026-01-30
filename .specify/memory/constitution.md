@@ -1,55 +1,53 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!-- SYNC IMPACT REPORT:
+Version change: N/A -> 1.0.0
+Modified principles: [PRINCIPLE_1_NAME] -> In-Memory First, [PRINCIPLE_2_NAME] -> Progressive Enhancement, [PRINCIPLE_3_NAME] -> Modular Architecture, [PRINCIPLE_4_NAME] -> Clean Code Standards, [PRINCIPLE_5_NAME] -> Security & Validation, [PRINCIPLE_6_NAME] -> Documentation & Usability
+Added sections: Phase-Specific Constraints, Development Workflow
+Removed sections: None
+Templates requiring updates: ✅ .specify/templates/plan-template.md, ✅ .specify/templates/spec-template.md, ✅ .specify/templates/tasks-template.md
+Follow-up TODOs: None
+-->
+# In-Memory Console-Based Todo Application Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### In-Memory First
+Phase I must be fully functional in-memory with no database persistence; All data must reside in RAM only; No external databases before Phase II; Python backend logic only; This ensures simplicity and rapid prototyping in initial phase.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### Progressive Enhancement
+Each phase must build on previous phases without breaking functionality; Technology stack must evolve systematically: Phase I (Python console) → Phase II (Next.js, FastAPI, SQLModel, Neon DB) → Phase III (AI integration) → Phase IV (Kubernetes) → Phase V (Advanced cloud deployment); Features must be backward compatible where possible.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### Modular Architecture
+All features must be modular and extensible; Clean and maintainable code architecture required; Code must follow PEP8 guidelines; Each module must have clear interfaces and responsibilities; Separation of concerns must be maintained across all phases.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### Clean Code Standards
+Code must follow PEP8 guidelines; Proper error handling and input validation required; REST API standards for Phase II; All configurations must be environment-based; Code quality, testing, performance, and security principles must be maintained.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### Security & Validation
+Proper error handling and input validation required; Secure authentication in web phase (Phase II); AI interactions must be context-aware in Phase III; Security and performance awareness throughout all phases; Data handling and secrets management must follow best practices.
 
-### [PRINCIPLE_6_NAME]
+### Documentation & Usability
+Console interface must be user-friendly and well-structured; Clear README for each phase required; Setup and installation guides must be provided; Usage instructions must be comprehensive; API documentation required from Phase II onwards.
 
+## Phase-Specific Constraints
 
-[PRINCIPLE__DESCRIPTION]
+- Phase I: No persistent storage (RAM only), no external databases, Python for backend logic
+- Phase II: REST API standards, secure authentication, multi-user support
+- Phase III: AI interactions context-aware, OpenAI ChatKit integration
+- Phase IV: Containerization best practices, Docker/Minikube/Helm
+- Phase V: Distributed system reliability, Kafka/Dapr integration
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+## Development Workflow
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
-
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
-
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+- All features must be modular and extensible
+- Each phase builds on previous without breaking functionality
+- Technology best practices must be followed in each phase
+- Cloud services must be cost-efficient from Phase IV onwards
+- Deployment must support scalability from Phase IV onwards
+- Codebase must remain organized across all phases
+- Proper error handling and input validation required throughout
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+This constitution supersedes all other practices and development guidelines; All phases must comply with these principles; Amendments require documentation and approval through formal process; All code reviews must verify constitution compliance; Codebase organization must be maintained across all phases.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2026-01-30 | **Last Amended**: 2026-01-30
